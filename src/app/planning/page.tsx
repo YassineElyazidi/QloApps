@@ -40,7 +40,7 @@ function Buttons({
         height: rowHeight,
         width: buttonWidth,
         background: "green",
-        marginRight: "2px",
+        marginRight: "3px",
         fontSize: `${Math.max(8, parseInt(buttonWidth) / 10)}px`,
       }}
     >
